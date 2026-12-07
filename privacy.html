@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="iPhoneアプリ「Postabi（ポスタビ）」のプライバシーポリシー / Privacy Policy for the iPhone app Postabi">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Postabi Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  :root{
+    --bg: #faf6ee;
+    --surface: #ffffff;
+    --surface-line: #e6dccb;
+    --ink: #1d1b19;
+    --ink-soft: #5a544b;
+    --ink-faint: #8a857b;
+    --teal: #9a6a12;
+    --teal-deep: #3b2a20;
+    --teal-wash: #f4ecdc;
+    --coral: #c0392b;
+    --coral-wash: #f8e4dc;
+    --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+    --font-body: "Noto Sans JP", "Hiragino Sans", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg: #1d1b19;
+      --surface: #26231f;
+      --surface-line: #3a3733;
+      --ink: #f4ecdc;
+      --ink-soft: #cfc9bd;
+      --ink-faint: #8a857b;
+      --teal: #e0b030;
+      --teal-deep: #f5c86a;
+      --teal-wash: #2e2b27;
+      --coral: #ff9b8a;
+      --coral-wash: #3a2620;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg: #1d1b19;
+    --surface: #26231f;
+    --surface-line: #3a3733;
+    --ink: #f4ecdc;
+    --ink-soft: #cfc9bd;
+    --ink-faint: #8a857b;
+    --teal: #e0b030;
+    --teal-deep: #f5c86a;
+    --teal-wash: #2e2b27;
+    --coral: #ff9b8a;
+    --coral-wash: #3a2620;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.85;
+    padding-inline: 20px;
+    padding-block: 40px;
+  }
+  main{
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .mark{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom: 28px;
+  }
+  .mark svg{ width:44px; height:44px; flex-shrink:0; }
+  .mark .name{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--teal-deep);
+    letter-spacing: .02em;
+  }
+  .mark .sub{
+    font-size: .78rem;
+    color: var(--ink-faint);
+    font-family: var(--font-mono);
+    letter-spacing: .04em;
+  }
+
+  header.hero{
+    border-bottom: 1px solid var(--surface-line);
+    padding-bottom: 28px;
+    margin-bottom: 32px;
+  }
+  h1{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.6rem, 5vw, 2.15rem);
+    color: var(--ink);
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+  .meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 10px 20px;
+    font-size: .85rem;
+    color: var(--ink-soft);
+  }
+  .meta span{ font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--ink-faint); }
+
+  .lede{
+    background: var(--teal-wash);
+    border: 1px solid var(--surface-line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    color: var(--ink);
+    font-size: .96rem;
+    margin-bottom: 36px;
+  }
+  .lede strong{ color: var(--teal-deep); }
+
+  section{
+    margin-bottom: 34px;
+  }
+  section h2{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--teal-deep);
+    display:flex;
+    align-items:baseline;
+    gap: 10px;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  section h2 .num{
+    font-family: var(--font-mono);
+    font-size: .78rem;
+    color: var(--coral);
+    background: var(--coral-wash);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-variant-numeric: tabular-nums;
+  }
+  section p{ margin: 0 0 12px; color: var(--ink); max-width: 62ch; }
+  section p.soft{ color: var(--ink-soft); font-size: .92rem; }
+  section ul{ margin: 0 0 12px; padding-left: 1.3em; }
+  section li{ margin-bottom: 8px; max-width: 60ch; }
+  section li::marker{ color: var(--teal); }
+
+  .card{
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card + .card{ margin-top: 12px; }
+  .card .label{
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 4px;
+  }
+  .card .value{ color: var(--ink); font-size: .95rem; }
+
+  a{ color: var(--teal); text-decoration-color: var(--surface-line); text-underline-offset: 3px; }
+  a:hover{ text-decoration-color: var(--teal); }
+
+  .contact{
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    border-radius: 16px;
+    padding: 24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap: 20px;
+    align-items:center;
+    justify-content: space-between;
+  }
+  .contact .who{ font-family: var(--font-display); font-weight:700; font-size:1.05rem; }
+  .contact .mail{
+    font-family: var(--font-mono);
+    font-size: .95rem;
+    color: var(--teal-deep);
+    background: var(--teal-wash);
+    padding: 8px 14px;
+    border-radius: 999px;
+  }
+
+  footer{
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--surface-line);
+    color: var(--ink-faint);
+    font-size: .8rem;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  .langs{ display:flex; gap:8px; margin: -12px 0 28px; font-size:.85rem; }
+  .langs a{ padding:4px 12px; border:1px solid var(--surface-line); border-radius:999px; text-decoration:none; background:var(--surface); }
+  .en-block{ margin-top: 56px; padding-top: 36px; border-top: 2px solid var(--surface-line); }
+  .en-block h1{ font-family: var(--font-body); }
+
+  @media (max-width: 480px){
+    .contact{ flex-direction:column; align-items:flex-start; }
+  }
+</style>
+
+</head>
+<body>
+<main>
+  <div class="mark">
+    <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="2" y="2" width="40" height="40" rx="11" fill="#1d1b19"/>
+      <g transform="rotate(-6 22 22)"><rect x="12" y="10" width="20" height="23" fill="#f4ecdc"/><rect x="14" y="12" width="16" height="15" fill="#e9a55b"/><circle cx="25" cy="17" r="2.2" fill="#fff4dc"/><polygon points="14,27 14,22 18,18 22,23 25,20 30,24 30,27" fill="#3d4f63"/></g>
+      <circle cx="14" cy="29" r="6" stroke="#e0b030" stroke-width="1.6"/>
+    </svg>
+    <div>
+      <div class="name">Postabi（ポスタビ）</div>
+      <div class="sub">com.colorofdays.postabi</div>
+    </div>
+  </div>
+
+  <nav class="langs" aria-label="Language">
+    <a href="#ja" lang="ja">日本語</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
+
+  <div id="ja" lang="ja">
+  <header class="hero">
+    <h1>プライバシーポリシー</h1>
+    <div class="meta">
+      <span>制定日 2026-12-07</span>
+      <span>開発 colorofdays（個人開発）</span>
+    </div>
+  </header>
+
+  <div class="lede">
+    <strong>要点：</strong> Postabiは、アカウント登録やログインを必要としません。選んだ写真や作ったポストカードは、お使いの端末の中だけに保存され、開発者のサーバーに送られることはありません。外部との通信が発生するのは、撮影場所から場所名の候補を出すとき（Apple）、無料版の広告（Google）、アプリ内購入（Apple）の3つで、詳しくは下記03〜05のとおりです。
+  </div>
+
+  <section>
+    <h2><span class="num">01</span>収集する情報</h2>
+    <p>Postabiは、アカウント登録やログインを必要とせず、氏名・メールアドレスなどの個人情報の入力も求めません。ポストカードにするために選んだ写真、入力した場所名・コメント、作ったポストカードの設定（「作ったもの」）と、編集し直すための縮小した写真のコピーは、すべてお使いの端末内にのみ保存されます。開発者のサーバーへ送信・アップロードすることはありません（開発者はサーバーを持っていません）。</p>
+    <p class="soft">選んだ写真に撮影日や撮影場所（緯度・経度）の情報が含まれている場合、日付と場所名の「候補」を出すために、その情報を端末内で読み取ります。撮影場所の情報があるときに限り、その緯度・経度を地名に変換するため、iOS標準の地名変換機能を通じてApple社に送信します（下記03）。候補を使うかどうかは、利用者が確認して決めます。</p>
+    <p class="soft">プレミアム版の購入状態を端末内に記録します。この情報は個人を特定するものではなく、外部に送信されることもありません。「作ったもの」は、設定画面の「すべて削除」で、アプリ内の写真のコピーとあわせていつでも消去できます。アプリを削除した場合も消去されます。</p>
+  </section>
+  <section>
+    <h2><span class="num">02</span>端末の権限について</h2>
+    <div class="card">
+      <div class="label">写真ライブラリ（写真を選ぶ）</div>
+      <div class="value">写真の選択には、iOS標準の写真ピッカーを使います。写真ライブラリ全体へのアクセス権限は必要なく、選んだ写真だけがアプリに渡されます。</div>
+    </div>
+    <div class="card">
+      <div class="label">写真ライブラリ（追加のみ）</div>
+      <div class="value">作ったポストカード（PNG画像）を写真アプリに保存するときに限り、写真ライブラリへの追加の許可を求めます。追加のみで、写真ライブラリ内の写真を読み取ることはありません。PDFは「ファイル」への保存や共有で書き出します。</div>
+    </div>
+    <div class="card">
+      <div class="label">位置情報</div>
+      <div class="value">端末の現在地は取得しません。位置情報の利用許可も求めません。場所名の候補には、選んだ写真に含まれている撮影場所の情報だけを使います。</div>
+    </div>
+  </section>
+  <section>
+    <h2><span class="num">03</span>地名の変換について（Apple）</h2>
+    <p>写真に撮影場所の情報があるとき、場所名の候補を出すために、iOS標準の地名変換機能（Core Location）を使います。この処理では、写真の緯度・経度がApple社に送信されます。写真そのものは送信されません。Apple社での取り扱いは、Appleのプライバシーポリシーをご確認ください。</p>
+    <p><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple プライバシーポリシー（apple.com）</a></p>
+  </section>
+  <section>
+    <h2><span class="num">04</span>広告について（Google AdMob）</h2>
+    <p>無料版では、スタート画面の下部にGoogle AdMobによるバナー広告を表示します。本アプリはApp Tracking Transparency（ATT）の許可リクエストを行わないため、他社のアプリやウェブサイトをまたいだ広告目的のトラッキングに必要な広告識別子（IDFA）は使用しません。法令により同意が必要な地域では、Googleの同意画面で広告に関する選択をしていただけます。選択内容は、アプリの設定画面の「広告の設定」からいつでも変更できます。</p>
+    <p>広告の配信・表示回数の計測・不正防止などの目的で、Google社がIPアドレス、広告関連の識別子・デバイス識別子、おおよその位置情報（IPアドレスに基づくもの）、機種やOSバージョンなどのデバイス情報を取得する場合があります。詳細はGoogleのプライバシーポリシーをご確認ください。</p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー（policies.google.com）</a></p>
+    <p class="soft">プレミアム版（アプリ内課金）をご購入いただくと、広告は表示されなくなります。</p>
+  </section>
+  <section>
+    <h2><span class="num">05</span>アプリ内購入について</h2>
+    <p>プレミアム版（買い切り）の購入は、Appleの提供するStoreKitを通じて処理されます。お支払い情報（クレジットカード番号など）を開発者が取得・保存することはなく、すべてAppleが管理します。購入状況の確認や復元も、Appleのアカウントに基づいて行われます。</p>
+  </section>
+  <section>
+    <h2><span class="num">06</span>第三者への情報提供</h2>
+    <p>上記の地名の変換（Apple）、広告配信（Google AdMob）、アプリ内課金（Apple）に関する範囲を除き、開発者が取得する個人情報は存在せず、第三者への提供・共有も行いません。</p>
+  </section>
+  <section>
+    <h2><span class="num">07</span>お子様のプライバシー</h2>
+    <p>本アプリは特定の年齢層（お子様）を対象としたものではなく、氏名や生年月日などの入力を求める機能も設けていません。13歳未満のお子様から意図的に個人情報を収集することはありません。</p>
+  </section>
+  <section>
+    <h2><span class="num">08</span>準拠法・開示等のご請求</h2>
+    <p>本ポリシーは日本法に基づいて解釈されるものとします。ご自身に関する情報の開示・訂正・利用停止等をご希望の場合は、11節の問い合わせ先までご連絡ください。</p>
+  </section>
+  <section>
+    <h2><span class="num">09</span>診断・クラッシュデータについて</h2>
+    <p>開発者独自のクラッシュ解析SDKは組み込んでいませんが、Appleの提供する標準的なクラッシュレポート機能を通じて、匿名化された診断情報が収集される場合があります。</p>
+  </section>
+  <section>
+    <h2><span class="num">10</span>プライバシーポリシーの変更</h2>
+    <p>法令の変更や機能追加に伴い、本ポリシーの内容を変更する場合があります。変更する際は、本ページの「最終更新」日付を更新するとともに、広告や課金に関わる重要な変更については、アプリ内の案内等でも周知するよう努めます。</p>
+    <p class="soft">本ポリシーは日本語版と英語版を提供しています。内容に相違がある場合は、日本語版を優先します。</p>
+  </section>
+  <section>
+    <h2><span class="num">11</span>お問い合わせ</h2>
+    <div class="contact">
+      <div>
+        <div class="who">colorofdays（Postabi 開発者）</div>
+        <div class="soft" style="color:var(--ink-soft); font-size:.85rem; margin-top:4px;">個人開発者（日本在住）が運営しています。本アプリに関するご質問・不具合のご連絡は下記までお願いします</div>
+      </div>
+      <div class="mail">info@colorofdays.com</div>
+    </div>
+  </section>
+  </div>
+
+  <div id="en" lang="en" class="en-block">
+  <header class="hero">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <span>Effective 2026-12-07</span>
+      <span>Developer: colorofdays (independent developer)</span>
+    </div>
+  </header>
+
+  <div class="lede">
+    <strong>Summary:</strong> Postabi does not require an account or sign-in. The photos you choose and the postcards you make are stored only on your device and are never sent to the developer's servers. Network communication occurs only for place-name suggestions from a photo's location (Apple), ads in the free version (Google), and in-app purchases (Apple), as described in sections 03 to 05.
+  </div>
+
+  <section>
+    <h2><span class="num">01</span>Information we collect</h2>
+    <p>Postabi does not require an account or sign-in and does not ask you to enter personal information such as your name or email address. The photos you choose, the place names and comments you enter, the settings of the postcards you make ("My cards"), and the reduced copies of photos kept for re-editing are stored only on your device. They are never sent or uploaded to the developer's servers (the developer does not operate any servers).</p>
+    <p class="soft">If a photo you choose contains its shooting date or location (latitude and longitude), the app reads this information on your device to suggest a date and place name. Only when location information is present, the latitude and longitude are sent to Apple through the standard iOS geocoding feature to convert them into place names (section 03). You decide whether to use a suggestion.</p>
+    <p class="soft">The app stores your Premium purchase status on your device. This does not identify you and is not sent anywhere. You can erase "My cards", together with the photo copies in the app, at any time with "Delete all" in Settings. They are also erased when you delete the app.</p>
+  </section>
+  <section>
+    <h2><span class="num">02</span>Device permissions</h2>
+    <div class="card">
+      <div class="label">Photo library (choosing photos)</div>
+      <div class="value">Photos are chosen with the standard iOS photo picker. The app does not need access to your whole photo library; only the photos you select are passed to the app.</div>
+    </div>
+    <div class="card">
+      <div class="label">Photo library (add-only)</div>
+      <div class="value">Only when you save a postcard (PNG image) to the Photos app, the app asks for permission to add photos. It is add-only; the app never reads the photos in your library. PDFs are exported by saving to Files or sharing.</div>
+    </div>
+    <div class="card">
+      <div class="label">Location</div>
+      <div class="value">The app does not get your device's current location and does not ask for location permission. Place-name suggestions use only the location information already contained in the photo you choose.</div>
+    </div>
+  </section>
+  <section>
+    <h2><span class="num">03</span>Place-name conversion (Apple)</h2>
+    <p>When a photo contains location information, the app uses the standard iOS geocoding feature (Core Location) to suggest place names. In this process, the photo's latitude and longitude are sent to Apple. The photo itself is not sent. Please see Apple's Privacy Policy for how Apple handles this information.</p>
+    <p><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy (apple.com)</a></p>
+  </section>
+  <section>
+    <h2><span class="num">04</span>Ads (Google AdMob)</h2>
+    <p>The free version shows a banner ad from Google AdMob at the bottom of the start screen. The app does not request App Tracking Transparency (ATT) permission, so it does not use the advertising identifier (IDFA) needed for tracking across other companies' apps and websites. In regions where consent is required by law, you can make your choices about ads in Google's consent form, and you can change them at any time from "Ad settings" in the app's Settings.</p>
+    <p>Google may collect information such as your IP address, advertising-related and device identifiers, approximate location (based on IP address), and device information such as model and OS version, for purposes including ad delivery, measuring impressions, and preventing fraud. Please see Google's Privacy Policy for details.</p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy (policies.google.com)</a></p>
+    <p class="soft">If you purchase Premium (in-app purchase), ads are no longer shown.</p>
+  </section>
+  <section>
+    <h2><span class="num">05</span>In-app purchases</h2>
+    <p>Premium (one-time purchase) is processed through Apple's StoreKit. The developer does not obtain or store payment information (such as credit card numbers); it is managed by Apple. Checking and restoring purchases are based on your Apple account.</p>
+  </section>
+  <section>
+    <h2><span class="num">06</span>Sharing with third parties</h2>
+    <p>Apart from place-name conversion (Apple), ad delivery (Google AdMob), and in-app purchases (Apple) described above, the developer does not obtain any personal information and does not provide or share it with third parties.</p>
+  </section>
+  <section>
+    <h2><span class="num">07</span>Children's privacy</h2>
+    <p>This app is not directed at any particular age group (such as children) and has no features that ask for a name or date of birth. We do not knowingly collect personal information from children under 13.</p>
+  </section>
+  <section>
+    <h2><span class="num">08</span>Governing law and requests</h2>
+    <p>This policy is governed by the laws of Japan. If you would like to request disclosure, correction, or suspension of use of information about you, please contact us using the details in section 11.</p>
+  </section>
+  <section>
+    <h2><span class="num">09</span>Diagnostics and crash data</h2>
+    <p>The app does not include the developer's own crash analytics SDK, but anonymized diagnostic information may be collected through Apple's standard crash reporting.</p>
+  </section>
+  <section>
+    <h2><span class="num">10</span>Changes to this policy</h2>
+    <p>We may change this policy due to changes in law or new features. When we do, we will update the "Last updated" date on this page and, for important changes related to ads or purchases, we will make efforts to notify you within the app as well.</p>
+    <p class="soft">This policy is available in Japanese and English. If there is any discrepancy, the Japanese version prevails.</p>
+  </section>
+  <section>
+    <h2><span class="num">11</span>Contact</h2>
+    <div class="contact">
+      <div>
+        <div class="who">colorofdays (developer of Postabi)</div>
+        <div class="soft" style="color:var(--ink-soft); font-size:.85rem; margin-top:4px;">Run by an independent developer based in Japan. Please send questions or bug reports about this app to the address below.</div>
+      </div>
+      <div class="mail">info@colorofdays.com</div>
+    </div>
+  </section>
+  </div>
+
+  <footer>
+    <span>Postabi プライバシーポリシー / Postabi Privacy Policy</span>
+    <span>最終更新 / Last updated: 2026-12-07</span>
+  </footer>
+</main>
+</body>
+</html>
